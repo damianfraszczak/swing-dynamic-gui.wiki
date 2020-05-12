@@ -1,3 +1,10 @@
+## Example of custom generated forms:
+| Default SWING LAF  |  Substance LAF |
+|---|---|
+| ![generated form](https://github.com/damianfraszczak/swing-dynamic-gui/blob/master/images/simple-tabbed-form.PNG)  |  ![generated form](https://github.com/damianfraszczak/swing-dynamic-gui/blob/master/images/crud-table-tabs-groups.PNG) |
+| ![generated form](https://github.com/damianfraszczak/swing-dynamic-gui/blob/master/images/simple-form-fieldset-group-validation.png) |  ![generated form](https://github.com/damianfraszczak/swing-dynamic-gui/blob/master/images/crud-validation.PNG) |
+
+## Creating custom form
 - Create used model and add `@DynamicFormField` annotations to some fields, for example
 ````java
 @DynamicFormConfig(
