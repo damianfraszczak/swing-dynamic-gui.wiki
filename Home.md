@@ -1,6 +1,6 @@
 # Table of Contents
 1. Custom forms
-  * Configuration options
-  * Validation options
+  1. Configuration options
+  2. Validation options
 2. Custom tables
-  * Configuration options
+  1. Configuration options
